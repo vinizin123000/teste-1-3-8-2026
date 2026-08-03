@@ -1,0 +1,28 @@
+import type { GlossarioTermo } from '@/types'
+
+export const GLOSSARIO_TERMOS: GlossarioTermo[] = [
+  { termo: 'Ação', def: 'Menor parte do capital social de uma empresa. Ao comprar uma ação, você se torna sócio dela.', modulo: 'Ações' },
+  { termo: 'Ativo', def: 'Tudo que coloca dinheiro no seu bolso: ações, imóveis alugados, títulos que pagam juros.', modulo: 'Educação Financeira' },
+  { termo: 'Passivo', def: 'Tudo que tira dinheiro do seu bolso: financiamentos, dívidas, carro que só gera custo.', modulo: 'Educação Financeira' },
+  { termo: 'B3', def: 'Bolsa de valores oficial do Brasil, onde ações, FIIs e outros ativos são negociados.', modulo: 'Bolsa de Valores' },
+  { termo: 'CDI', def: 'Certificado de Depósito Interbancário — taxa usada como referência para grande parte dos investimentos de renda fixa no Brasil.', modulo: 'Renda Fixa' },
+  { termo: 'Selic', def: 'Taxa básica de juros da economia brasileira, definida pelo Banco Central. Referência para praticamente todo investimento no país.', modulo: 'Juros e Inflação' },
+  { termo: 'IPCA', def: 'Índice oficial de inflação do Brasil, medido mensalmente pelo IBGE.', modulo: 'Juros e Inflação' },
+  { termo: 'Tesouro Direto', def: 'Programa do governo que permite pessoas físicas comprarem títulos públicos diretamente pela internet.', modulo: 'Tesouro Direto' },
+  { termo: 'CDB', def: 'Certificado de Depósito Bancário — título de renda fixa emitido por bancos, protegido pelo FGC até certo limite.', modulo: 'Renda Fixa' },
+  { termo: 'FII', def: 'Fundo de Investimento Imobiliário — permite investir em imóveis (ou recebíveis imobiliários) através da bolsa, com renda mensal via aluguéis.', modulo: 'Fundos Imobiliários (FIIs)' },
+  { termo: 'Dividendo', def: 'Parte do lucro de uma empresa distribuída aos acionistas, geralmente em dinheiro.', modulo: 'Dividendos' },
+  { termo: 'Dividend Yield', def: 'Percentual que representa quanto uma ação ou FII pagou de dividendos em relação ao seu preço.', modulo: 'Dividendos' },
+  { termo: 'P/L', def: 'Preço sobre Lucro — indicador que mostra quantos anos levaria para recuperar o investimento apenas com os lucros da empresa.', modulo: 'Análise de Indicadores' },
+  { termo: 'P/VP', def: 'Preço sobre Valor Patrimonial — compara o preço de mercado de uma ação com seu valor contábil.', modulo: 'Análise de Indicadores' },
+  { termo: 'ROE', def: 'Retorno sobre o Patrimônio Líquido — mede a eficiência de uma empresa em gerar lucro com o capital dos acionistas.', modulo: 'Análise de Indicadores' },
+  { termo: 'Juro Composto', def: "Juro que incide sobre o valor original mais os juros já acumulados — 'juro sobre juro'.", modulo: 'Educação Financeira' },
+  { termo: 'Reserva de Emergência', def: 'Quantia guardada com alta liquidez, equivalente a 3-6 meses de gastos, para imprevistos.', modulo: 'Organização Financeira' },
+  { termo: 'Diversificação', def: 'Estratégia de distribuir investimentos entre diferentes ativos para reduzir o risco total da carteira.', modulo: 'Diversificação' },
+  { termo: 'Liquidez', def: 'Facilidade e velocidade com que um ativo pode ser convertido em dinheiro sem perda significativa de valor.', modulo: 'Renda Fixa' },
+  { termo: 'Volatilidade', def: 'Medida de quanto o preço de um ativo varia ao longo do tempo — quanto maior, mais arriscado no curto prazo.', modulo: 'Gestão de Risco' },
+  { termo: 'IFIX', def: 'Índice que mede o desempenho médio dos Fundos Imobiliários mais negociados na B3.', modulo: 'Fundos Imobiliários (FIIs)' },
+  { termo: 'Ibovespa', def: 'Principal índice da bolsa brasileira, representando o desempenho médio das ações mais negociadas.', modulo: 'Bolsa de Valores' },
+  { termo: 'BDR', def: 'Brazilian Depositary Receipt — permite investir em empresas estrangeiras através da bolsa brasileira.', modulo: 'Investimento Internacional' },
+  { termo: 'ETF', def: 'Fundo negociado em bolsa que replica um índice, permitindo investir em uma cesta de ativos com uma única compra.', modulo: 'Investimento Internacional' },
+]
